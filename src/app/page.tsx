@@ -93,6 +93,12 @@ export default function HomePage() {
               date: "May 2026",
               slug: "/blog/first-year-debate",
             },
+            {
+              title: "Fall 2026 Debate Record",
+              desc: "My Fall 2026 Debate Record, debating in junior varsity.",
+              date: "Dec 2026",
+              slug: "/blog/fall-2026-debate",
+            }
           ].map((post) => (
             <Link
               key={post.slug}
